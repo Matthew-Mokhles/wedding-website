@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<link rel="shortcut icon" href="./assets/img/favicon.png" type="image/png">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description"
+		content="You are invited to Youhanna and Jolie's engagement celebration on April 13, 2026 at 8 PM at the Cathedral of Archangel Michael, Aswan.">
+	<title>Youhanna & Jolie | Engagement | April 13, 2026</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Great+Vibes&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./css/style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+	<!-- Floating petals -->
+	<div class="petals-container" id="petals-container"></div>
+
+	<!-- Hero Section -->
+	<section class="hero" id="hero">
+		<div class="hero-overlay"></div>
+		<div class="hero-content">
+			<p class="hero-subtitle" data-aos="fade-up">YOU ARE INVITED TO</p>
+			<h1 class="couple-names" data-aos="fade-up">
+				<span class="name">Youhanna</span>
+				<span class="amp">&</span>
+				<span class="name">Jolie</span>
+			</h1>
+			<p class="event-type" data-aos="fade-up">E N G A G E M E N T</p>
+			<div class="divider" data-aos="fade-up">
+				<span class="line"></span>
+				<i class="fa-solid fa-heart"></i>
+				<span class="line"></span>
+			</div>
+			<p class="save-the-date" data-aos="fade-up">SAVE THE DATE</p>
+		</div>
+		<div class="scroll-indicator">
+			<span>Scroll</span>
+			<div class="scroll-line"></div>
+		</div>
+	</section>
+
+	<!-- Countdown Section -->
+	<section class="countdown-section" id="countdown">
+		<div class="section-container">
+			<h2 class="section-title">Counting Down To Our Special Day</h2>
+			<div class="countdown-wrapper" id="countdown-timer">
+				<div class="countdown-block">
+					<span class="countdown-number" id="days">00</span>
+					<span class="countdown-label">Days</span>
+				</div>
+				<div class="countdown-separator">:</div>
+				<div class="countdown-block">
+					<span class="countdown-number" id="hours">00</span>
+					<span class="countdown-label">Hours</span>
+				</div>
+				<div class="countdown-separator">:</div>
+				<div class="countdown-block">
+					<span class="countdown-number" id="minutes">00</span>
+					<span class="countdown-label">Minutes</span>
+				</div>
+				<div class="countdown-separator">:</div>
+				<div class="countdown-block">
+					<span class="countdown-number" id="seconds">00</span>
+					<span class="countdown-label">Seconds</span>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Event Details Section -->
+	<section class="details-section" id="details">
+		<div class="section-container">
+			<h2 class="section-title">Celebration Details</h2>
+			<div class="details-grid">
+				<div class="detail-card" data-aos="fade-right">
+					<div class="detail-icon">
+						<i class="fa-regular fa-calendar"></i>
+					</div>
+					<h3>Date</h3>
+					<p class="detail-primary">April 13, 2026</p>
+					<p class="detail-secondary">Monday</p>
+				</div>
+				<div class="detail-card" data-aos="fade-up">
+					<div class="detail-icon">
+						<i class="fa-regular fa-clock"></i>
+					</div>
+					<h3>Time</h3>
+					<p class="detail-primary">8:00 PM</p>
+					<p class="detail-secondary">Evening Ceremony</p>
+				</div>
+				<div class="detail-card" data-aos="fade-left">
+					<div class="detail-icon">
+						<i class="fa-solid fa-church"></i>
+					</div>
+					<h3>Venue</h3>
+					<p class="detail-primary">Cathedral of Archangel Michael</p>
+					<p class="detail-secondary">Aswan, Egypt</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Invitation Card Section -->
+	<section class="invitation-section" id="invitation">
+		<div class="section-container">
+			<h2 class="section-title">Our Invitation</h2>
+			<div class="invitation-card-wrapper">
+				<img src="./assets/img/invitation-card.png" alt="Youhanna and Jolie Engagement Invitation" class="invitation-image" id="invitation-image">
+			</div>
+		</div>
+	</section>
+
+	<!-- RSVP / Footer Section -->
+	<section class="footer-section" id="footer">
+		<div class="section-container">
+			<div class="footer-content">
+				<p class="footer-message">We would be honored by your presence<br>at this joyful celebration of our love.</p>
+				<div class="divider">
+					<span class="line"></span>
+					<i class="fa-solid fa-heart"></i>
+					<span class="line"></span>
+				</div>
+				<h2 class="footer-names">Youhanna & Jolie</h2>
+				<p class="footer-date">April 13, 2026 &bull; Aswan</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Background Music -->
+	<div class="music-control" id="music-control">
+		<audio src="./assets/mp3/song.mp3" id="my_audio" loop="loop"></audio>
+		<button class="music-btn" id="music-btn" aria-label="Toggle music">
+			<i class="fa-solid fa-volume-xmark" id="music-icon"></i>
+		</button>
+	</div>
+
+	<script src="./js/script.js"></script>
+</body>
+
+</html>
